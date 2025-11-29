@@ -1,0 +1,17 @@
+.app-shell {
+  height: 100vh;
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 22px;
+  padding: 26px 26px 18px;
+  background: #0f0f0f;
+  overflow: hidden;
+}
+
+.hidden-audio {
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  opacity: 0;
+}

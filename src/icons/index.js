@@ -1,0 +1,8 @@
+export { default as AddSongIcon } from './AddSongIcon.jsx'
+export { default as MuteIcon } from './MuteIcon.jsx'
+export { default as NextIcon } from './NextIcon.jsx'
+export { default as PauseIcon } from './PauseIcon.jsx'
+export { default as PlayIcon } from './PlayIcon.jsx'
+export { default as PreviousIcon } from './PreviousIcon.jsx'
+export { default as TrashIcon } from './TrashIcon.jsx'
+export { default as VolumeIcon } from './VolumeIcon.jsx'
